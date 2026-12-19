@@ -1,0 +1,1008 @@
+{
+  "metadata": {
+    "run_id": "stale_observation-20261219T132727Z-7c76274d",
+    "device": {
+      "serial": "emulator-5554",
+      "model": "Android SDK built for x86_64",
+      "manufacturer": "unknown",
+      "release": "15",
+      "sdk": "35",
+      "abi": "x86_64"
+    },
+    "adb_path": "E:\\Android\\Sdk\\platform-tools\\adb.exe",
+    "executor": {
+      "name": "agent_runtime_adb",
+      "version": "0.1.0"
+    },
+    "model": {
+      "name": "none",
+      "version": "deterministic-fixture"
+    }
+  },
+  "observations": [
+    {
+      "observation_id": "392405c725c4d8ac14471d45",
+      "content_hash": "3ebbcc6656a5b8f9ff6e857e494c9434ed4b7c5c73707a9fb2d9e4327d10889a",
+      "sequence": 1,
+      "timestamp": "2026-12-19T13:27:30.034806Z",
+      "package": "com.example.agentfixture",
+      "activity": "com.example.agentfixture/com.example.agentfixture.MainActivity",
+      "hierarchy_path": "logs\\stale_observation-20261219T132727Z-7c76274d\\392405c725c4d8ac14471d45.xml",
+      "screenshot_path": "logs\\stale_observation-20261219T132727Z-7c76274d\\392405c725c4d8ac14471d45.png",
+      "nodes": [
+        {
+          "node_id": "85622c40fcf7abea8c31",
+          "index": "0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "",
+          "package": "",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": false,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "node_id": "e61fcf050ca66fc4ee41",
+          "index": "0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.FrameLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e813a71106f53b21c09a",
+          "index": "0.0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.LinearLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e357c76d50f7f0daf521",
+          "index": "0.0.0.0",
+          "text": "",
+          "resource_id": "android:id/content",
+          "class_name": "android.widget.FrameLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e342f4aab9e090993a7b",
+          "index": "0.0.0.0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.LinearLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "fa7b465084fe774886f2",
+          "index": "0.0.0.0.0.0",
+          "text": "Notes",
+          "resource_id": "",
+          "class_name": "android.widget.TextView",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            42,
+            1038,
+            211
+          ],
+          "center": [
+            540,
+            126
+          ]
+        },
+        {
+          "node_id": "aafb163fc753fb9ef8ad",
+          "index": "0.0.0.0.0.1",
+          "text": "Write a note",
+          "resource_id": "com.example.agentfixture:id/note_text",
+          "class_name": "android.widget.EditText",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            211,
+            1038,
+            329
+          ],
+          "center": [
+            540,
+            270
+          ]
+        },
+        {
+          "node_id": "33661b000d547ef81ee2",
+          "index": "0.0.0.0.0.2",
+          "text": "SAVE NOTE",
+          "resource_id": "com.example.agentfixture:id/save_note",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            329,
+            1038,
+            455
+          ],
+          "center": [
+            540,
+            392
+          ]
+        },
+        {
+          "node_id": "8bc90b630f1ba9fce49b",
+          "index": "0.0.0.0.0.3",
+          "text": "No note saved",
+          "resource_id": "com.example.agentfixture:id/note_status",
+          "class_name": "android.widget.TextView",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            455,
+            1038,
+            602
+          ],
+          "center": [
+            540,
+            528
+          ]
+        },
+        {
+          "node_id": "a5cd5549d2bb9bc3ccca",
+          "index": "0.0.0.0.0.4",
+          "text": "BACK TO HOME",
+          "resource_id": "",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            602,
+            1038,
+            728
+          ],
+          "center": [
+            540,
+            665
+          ]
+        },
+        {
+          "node_id": "f976028c1b1750d594a1",
+          "index": "0.0.1",
+          "text": "",
+          "resource_id": "android:id/navigationBarBackground",
+          "class_name": "android.view.View",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            2274,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            2337
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "6cff2485c7cee4d0a9d4cfa8",
+      "content_hash": "791db85cbe0be57a63a958bbdb0fde97078b58b657ce990b9381c71a2f887cfc",
+      "sequence": 2,
+      "timestamp": "2026-12-19T13:27:33.617847Z",
+      "package": "com.example.agentfixture",
+      "activity": "com.example.agentfixture/com.example.agentfixture.MainActivity",
+      "hierarchy_path": "logs\\stale_observation-20261219T132727Z-7c76274d\\6cff2485c7cee4d0a9d4cfa8.xml",
+      "screenshot_path": "logs\\stale_observation-20261219T132727Z-7c76274d\\6cff2485c7cee4d0a9d4cfa8.png",
+      "nodes": [
+        {
+          "node_id": "85622c40fcf7abea8c31",
+          "index": "0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "",
+          "package": "",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": false,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "node_id": "e61fcf050ca66fc4ee41",
+          "index": "0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.FrameLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e813a71106f53b21c09a",
+          "index": "0.0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.LinearLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e357c76d50f7f0daf521",
+          "index": "0.0.0.0",
+          "text": "",
+          "resource_id": "android:id/content",
+          "class_name": "android.widget.FrameLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e342f4aab9e090993a7b",
+          "index": "0.0.0.0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.LinearLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "8824a0a4529a8f77a22e",
+          "index": "0.0.0.0.0.0",
+          "text": "Agent Fixture",
+          "resource_id": "",
+          "class_name": "android.widget.TextView",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            42,
+            1038,
+            211
+          ],
+          "center": [
+            540,
+            126
+          ]
+        },
+        {
+          "node_id": "8cff27738309ed4bee25",
+          "index": "0.0.0.0.0.1",
+          "text": "Deterministic, local-only task fixture",
+          "resource_id": "",
+          "class_name": "android.widget.TextView",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            211,
+            1038,
+            358
+          ],
+          "center": [
+            540,
+            284
+          ]
+        },
+        {
+          "node_id": "eefcad791194e91a2f04",
+          "index": "0.0.0.0.0.2",
+          "text": "OPEN CALCULATOR",
+          "resource_id": "com.example.agentfixture:id/open_calculator",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            358,
+            1038,
+            484
+          ],
+          "center": [
+            540,
+            421
+          ]
+        },
+        {
+          "node_id": "69d8b44439e1a5a51098",
+          "index": "0.0.0.0.0.3",
+          "text": "OPEN BROWSER",
+          "resource_id": "com.example.agentfixture:id/open_browser",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            484,
+            1038,
+            610
+          ],
+          "center": [
+            540,
+            547
+          ]
+        },
+        {
+          "node_id": "c4e68e1fc89cf3f5d3e2",
+          "index": "0.0.0.0.0.4",
+          "text": "OPEN NOTES",
+          "resource_id": "com.example.agentfixture:id/open_notes",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            610,
+            1038,
+            736
+          ],
+          "center": [
+            540,
+            673
+          ]
+        },
+        {
+          "node_id": "01e6b2f5ef8dd8013f86",
+          "index": "0.0.0.0.0.5",
+          "text": "OPEN LONG PAGE",
+          "resource_id": "com.example.agentfixture:id/open_long_page",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            736,
+            1038,
+            862
+          ],
+          "center": [
+            540,
+            799
+          ]
+        },
+        {
+          "node_id": "8048f616e7cbb03ff6b2",
+          "index": "0.0.0.0.0.6",
+          "text": "SHOW DIALOG",
+          "resource_id": "com.example.agentfixture:id/show_dialog",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            862,
+            1038,
+            988
+          ],
+          "center": [
+            540,
+            925
+          ]
+        },
+        {
+          "node_id": "25d0f80eacf8aabd08e8",
+          "index": "0.0.0.0.0.7",
+          "text": "MANUAL TAKEOVER",
+          "resource_id": "com.example.agentfixture:id/manual_takeover",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            988,
+            1038,
+            1114
+          ],
+          "center": [
+            540,
+            1051
+          ]
+        },
+        {
+          "node_id": "2787eb3d88e5a5d06a29",
+          "index": "0.0.0.0.0.8",
+          "text": "INTENTIONAL FAILURE",
+          "resource_id": "com.example.agentfixture:id/intentional_failure",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            1114,
+            1038,
+            1240
+          ],
+          "center": [
+            540,
+            1177
+          ]
+        },
+        {
+          "node_id": "f976028c1b1750d594a1",
+          "index": "0.0.1",
+          "text": "",
+          "resource_id": "android:id/navigationBarBackground",
+          "class_name": "android.view.View",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            2274,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            2337
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "8f1daaf75646a90de228dc21",
+      "content_hash": "ae0c509e9dbbd5ffa0d4a8b1b1c4cc0e75bbb0c7130d518405590dcd59e48dd7",
+      "sequence": 3,
+      "timestamp": "2026-12-19T13:27:36.472331Z",
+      "package": "com.example.agentfixture",
+      "activity": "com.example.agentfixture/com.example.agentfixture.MainActivity",
+      "hierarchy_path": "logs\\stale_observation-20261219T132727Z-7c76274d\\8f1daaf75646a90de228dc21.xml",
+      "screenshot_path": "logs\\stale_observation-20261219T132727Z-7c76274d\\8f1daaf75646a90de228dc21.png",
+      "nodes": [
+        {
+          "node_id": "85622c40fcf7abea8c31",
+          "index": "0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "",
+          "package": "",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": false,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        {
+          "node_id": "e61fcf050ca66fc4ee41",
+          "index": "0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.FrameLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e813a71106f53b21c09a",
+          "index": "0.0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.LinearLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e357c76d50f7f0daf521",
+          "index": "0.0.0.0",
+          "text": "",
+          "resource_id": "android:id/content",
+          "class_name": "android.widget.FrameLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "e342f4aab9e090993a7b",
+          "index": "0.0.0.0.0",
+          "text": "",
+          "resource_id": "",
+          "class_name": "android.widget.LinearLayout",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            0,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            1200
+          ]
+        },
+        {
+          "node_id": "47cfbb3307c8ee091f11",
+          "index": "0.0.0.0.0.0",
+          "text": "Browser",
+          "resource_id": "",
+          "class_name": "android.widget.TextView",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            42,
+            1038,
+            211
+          ],
+          "center": [
+            540,
+            126
+          ]
+        },
+        {
+          "node_id": "d947f0bec2d834c55b07",
+          "index": "0.0.0.0.0.1",
+          "text": "Search keyword",
+          "resource_id": "com.example.agentfixture:id/search_input",
+          "class_name": "android.widget.EditText",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            211,
+            1038,
+            329
+          ],
+          "center": [
+            540,
+            270
+          ]
+        },
+        {
+          "node_id": "87f61bdfdf246f138f95",
+          "index": "0.0.0.0.0.2",
+          "text": "SEARCH",
+          "resource_id": "com.example.agentfixture:id/search_button",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            329,
+            1038,
+            455
+          ],
+          "center": [
+            540,
+            392
+          ]
+        },
+        {
+          "node_id": "262dd309ef9259e4ff45",
+          "index": "0.0.0.0.0.3",
+          "text": "No search yet",
+          "resource_id": "com.example.agentfixture:id/search_result",
+          "class_name": "android.widget.TextView",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            455,
+            1038,
+            602
+          ],
+          "center": [
+            540,
+            528
+          ]
+        },
+        {
+          "node_id": "a5cd5549d2bb9bc3ccca",
+          "index": "0.0.0.0.0.4",
+          "text": "BACK TO HOME",
+          "resource_id": "",
+          "class_name": "android.widget.Button",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": true,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            42,
+            602,
+            1038,
+            728
+          ],
+          "center": [
+            540,
+            665
+          ]
+        },
+        {
+          "node_id": "f976028c1b1750d594a1",
+          "index": "0.0.1",
+          "text": "",
+          "resource_id": "android:id/navigationBarBackground",
+          "class_name": "android.view.View",
+          "package": "com.example.agentfixture",
+          "content_desc": "",
+          "clickable": false,
+          "enabled": true,
+          "scrollable": false,
+          "bounds": [
+            0,
+            2274,
+            1080,
+            2400
+          ],
+          "center": [
+            540,
+            2337
+          ]
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "open_app-2",
+      "observation_id": "392405c725c4d8ac14471d45",
+      "action_type": "open_app",
+      "target": {
+        "package": "com.example.agentfixture"
+      },
+      "precondition": null,
+      "postcondition": {
+        "type": "package_is",
+        "package": "com.example.agentfixture"
+      },
+      "risk_level": "low",
+      "timeout": 30,
+      "started_at": "2026-12-19T13:27:30.127138Z",
+      "execution_result": "succeeded",
+      "verification_result": "passed",
+      "precondition_result": "passed",
+      "execution_detail": {
+        "package": "com.example.agentfixture"
+      },
+      "after_observation_id": "6cff2485c7cee4d0a9d4cfa8",
+      "finished_at": "2026-12-19T13:27:33.712404Z",
+      "duration_ms": 3584.76
+    },
+    {
+      "action_id": "tap-3",
+      "observation_id": "6cff2485c7cee4d0a9d4cfa8",
+      "action_type": "tap",
+      "target": {
+        "resource_id": "com.example.agentfixture:id/open_browser"
+      },
+      "precondition": null,
+      "postcondition": {
+        "type": "text_present",
+        "text": "Browser"
+      },
+      "risk_level": "low",
+      "timeout": 30,
+      "started_at": "2026-12-19T13:27:33.712404Z",
+      "execution_result": "succeeded",
+      "verification_result": "passed",
+      "precondition_result": "passed",
+      "execution_detail": {
+        "node_id": "69d8b44439e1a5a51098",
+        "center": [
+          540,
+          547
+        ]
+      },
+      "after_observation_id": "8f1daaf75646a90de228dc21",
+      "finished_at": "2026-12-19T13:27:36.556738Z",
+      "duration_ms": 2844.35
+    },
+    {
+      "action_id": "tap-3",
+      "observation_id": "6cff2485c7cee4d0a9d4cfa8",
+      "action_type": "tap",
+      "target": {
+        "resource_id": "com.example.agentfixture:id/open_browser"
+      },
+      "precondition": null,
+      "postcondition": {
+        "type": "text_present",
+        "text": "Browser"
+      },
+      "risk_level": "low",
+      "timeout": 30,
+      "started_at": "2026-12-19T13:27:36.556738Z",
+      "execution_result": "stale_observation",
+      "verification_result": "not_run",
+      "error": "Action observation_id does not match current observation",
+      "finished_at": "2026-12-19T13:27:36.556738Z",
+      "duration_ms": 0.01
+    }
+  ],
+  "result": {
+    "task": "stale_observation",
+    "success": true,
+    "steps": [
+      {
+        "action_id": "tap-3",
+        "observation_id": "6cff2485c7cee4d0a9d4cfa8",
+        "action_type": "tap",
+        "target": {
+          "resource_id": "com.example.agentfixture:id/open_browser"
+        },
+        "precondition": null,
+        "postcondition": {
+          "type": "text_present",
+          "text": "Browser"
+        },
+        "risk_level": "low",
+        "timeout": 30,
+        "started_at": "2026-12-19T13:27:33.712404Z",
+        "execution_result": "succeeded",
+        "verification_result": "passed",
+        "precondition_result": "passed",
+        "execution_detail": {
+          "node_id": "69d8b44439e1a5a51098",
+          "center": [
+            540,
+            547
+          ]
+        },
+        "after_observation_id": "8f1daaf75646a90de228dc21",
+        "finished_at": "2026-12-19T13:27:36.556738Z",
+        "duration_ms": 2844.35
+      },
+      {
+        "action_id": "tap-3",
+        "observation_id": "6cff2485c7cee4d0a9d4cfa8",
+        "action_type": "tap",
+        "target": {
+          "resource_id": "com.example.agentfixture:id/open_browser"
+        },
+        "precondition": null,
+        "postcondition": {
+          "type": "text_present",
+          "text": "Browser"
+        },
+        "risk_level": "low",
+        "timeout": 30,
+        "started_at": "2026-12-19T13:27:36.556738Z",
+        "execution_result": "stale_observation",
+        "verification_result": "not_run",
+        "error": "Action observation_id does not match current observation",
+        "finished_at": "2026-12-19T13:27:36.556738Z",
+        "duration_ms": 0.01
+      }
+    ],
+    "old_action_blocked": true
+  }
+}

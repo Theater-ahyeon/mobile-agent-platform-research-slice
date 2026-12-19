@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "run_id": "stop-20261219T132727Z-14f01b75",
+    "device": {
+      "serial": "emulator-5554",
+      "model": "Android SDK built for x86_64",
+      "manufacturer": "unknown",
+      "release": "15",
+      "sdk": "35",
+      "abi": "x86_64"
+    },
+    "adb_path": "E:\\Android\\Sdk\\platform-tools\\adb.exe",
+    "executor": {
+      "name": "agent_runtime_adb",
+      "version": "0.1.0"
+    },
+    "model": {
+      "name": "none",
+      "version": "deterministic-fixture"
+    }
+  },
+  "observations": [],
+  "actions": [],
+  "result": {
+    "task": "stop",
+    "success": false,
+    "error": "AdbError: adb command failed with exit 137"
+  }
+}
