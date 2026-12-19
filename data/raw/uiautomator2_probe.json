@@ -1,0 +1,24 @@
+{
+  "executor": "uiautomator2",
+  "version": "unknown",
+  "device": {
+    "currentPackageName": "com.example.agentfixture",
+    "displayHeight": 2400,
+    "displayRotation": 0,
+    "displaySizeDpX": 411,
+    "displaySizeDpY": 914,
+    "displayWidth": 1080,
+    "productName": "sdk_phone64_x86_64",
+    "screenOn": true,
+    "sdkInt": 35,
+    "naturalOrientation": true
+  },
+  "hierarchy_node_count_approx": 47,
+  "screenshot": "E:\\AI\\Temp\\Tasks\\mobile-agent-platform\\uiautomator2\\home.png",
+  "home_resource_id_present": true,
+  "browser_visible": true,
+  "search_verified": true,
+  "first_effective_action_ms": 6453.2,
+  "task_duration_ms": 10358.81,
+  "success": true
+}

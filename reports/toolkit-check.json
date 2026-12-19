@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-19T14:26:17.798523Z",
+  "device": {
+    "serial": "emulator-5554",
+    "model": "Android SDK built for x86_64",
+    "manufacturer": "unknown",
+    "release": "15",
+    "sdk": "35",
+    "abi": "x86_64"
+  },
+  "package": "com.example.agentfixture",
+  "node_count": 11,
+  "checks": {
+    "has_accessibility_nodes": true,
+    "has_resource_ids": true,
+    "has_text_labels": true,
+    "has_input": true,
+    "has_scrollable": false,
+    "duplicate_resource_ids": 0
+  },
+  "resource_ids": [
+    "android:id/content",
+    "com.example.agentfixture:id/search_input",
+    "com.example.agentfixture:id/search_button",
+    "com.example.agentfixture:id/search_result",
+    "android:id/navigationBarBackground"
+  ],
+  "texts": [
+    "Browser",
+    "Search keyword",
+    "SEARCH",
+    "No search yet",
+    "BACK TO HOME"
+  ]
+}

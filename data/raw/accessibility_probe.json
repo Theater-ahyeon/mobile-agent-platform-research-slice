@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-12-19T13:07:15.4689661Z",
+  "observation_latency_ms": 201.9028,
+  "service_package": "com.example.runtimeprobe",
+  "device": {
+    "sdk": "35",
+    "serial": "emulator-5554",
+    "model": "Android SDK built for x86_64"
+  },
+  "architecture": "A_independent_accessibility_runtime",
+  "first_effective_action_ms": 134.2903,
+  "observation_log_found": true,
+  "success": true,
+  "tap_log_found": true,
+  "command": "adb shell am broadcast -n com.example.runtimeprobe/.RuntimeCommandReceiver ..."
+}

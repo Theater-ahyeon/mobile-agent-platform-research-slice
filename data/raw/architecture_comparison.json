@@ -1,0 +1,84 @@
+{
+  "captured_at": "2026-12-19T13:17:30Z",
+  "device": {
+    "serial": "emulator-5554",
+    "model": "Android SDK built for x86_64",
+    "android_release": "15",
+    "sdk": 35,
+    "resolution": "1080x2400"
+  },
+  "fixture": "com.example.agentfixture",
+  "repetitions": {
+    "A": 1,
+    "B": 2,
+    "C": "1 composite toolkit suite plus 2 executor repetitions"
+  },
+  "architectures": [
+    {
+      "id": "A",
+      "name": "Independent Kotlin AccessibilityService probe",
+      "source": "data/raw/accessibility_probe.json",
+      "first_effective_action_latency_ms": 134.2903,
+      "task_completion_rate": null,
+      "single_step_action_success_rate": 1.0,
+      "control_locator_success_rate": 1.0,
+      "postcondition_verification_accuracy": null,
+      "stale_observation_misexecution_rate": null,
+      "failure_recovery_rate": null,
+      "user_takeover_recovery_rate": null,
+      "installation_steps": 5,
+      "dependency_count_or_size": "custom APK 1 probe APK, plus Android SDK build tools",
+      "android_compatibility": "API 35 probe passed",
+      "self_drawn_and_webview_coverage": "not measured",
+      "development_maintenance_complexity": "high in this experiment because observation, screenshot, policy, protocol and trace layers were still missing",
+      "license_release_constraint": "new code, no third-party runtime license dependency",
+      "evidence": ["experiments/runtime_probe", "scripts/build_runtime_probe.ps1", "data/raw/accessibility_probe.json"]
+    },
+    {
+      "id": "B",
+      "name": "Existing uiautomator2 executor",
+      "source": "data/raw/uiautomator2_probe.json and data/raw/uiautomator2_task_runs.json",
+      "first_effective_action_latency_ms": 6453.2,
+      "task_completion_rate": 0.6667,
+      "single_step_action_success_rate": null,
+      "control_locator_success_rate": 1.0,
+      "postcondition_verification_accuracy": null,
+      "stale_observation_misexecution_rate": 1.0,
+      "failure_recovery_rate": 1.0,
+      "user_takeover_recovery_rate": null,
+      "installation_steps": 4,
+      "dependency_count_or_size": "u2.apk 3,725,116 bytes plus Python dependencies",
+      "android_compatibility": "API 35 passed after building u2.apk from server source",
+      "self_drawn_and_webview_coverage": "not measured",
+      "development_maintenance_complexity": "low for basic actions, high when adding policy, trace, stale-frame and verification semantics",
+      "license_release_constraint": "MIT root license, server and dependency notices still apply",
+      "evidence": ["SOURCE_EVIDENCE.md", "https://github.com/openatx/uiautomator2/tree/e197346cc6b936b142c688c46e74bb0f860e3a9a", "scripts/run_uiautomator2_probe.py", "scripts/run_uiautomator2_tasks.py"]
+    },
+    {
+      "id": "C",
+      "name": "Toolkit-first with existing executor",
+      "source": "reports/toolkit-suite.json plus data/raw/uiautomator2_task_runs.json",
+      "first_effective_action_latency_ms": 658.44,
+      "task_completion_rate": null,
+      "single_step_action_success_rate": null,
+      "control_locator_success_rate": 1.0,
+      "postcondition_verification_accuracy": null,
+      "stale_observation_misexecution_rate": null,
+      "failure_recovery_rate": null,
+      "user_takeover_recovery_rate": null,
+      "installation_steps": 4,
+      "dependency_count_or_size": "same executor as B plus checker code, no Android runtime APK",
+      "android_compatibility": "API 35 toolkit suite passed",
+      "self_drawn_and_webview_coverage": "accessibility fixture coverage passed, self-drawn/WebView not measured",
+      "development_maintenance_complexity": "lowest for developer-facing compatibility checks, but still needs the same local policy and trace kernel as B",
+      "license_release_constraint": "checker is new code. Executor license follows selected adapter",
+      "evidence": ["agent_runtime/toolkit.py", "scripts/run_toolkit_suite.py", "reports/toolkit-suite.json"]
+    }
+  ],
+  "interpretation_rules": {
+    "null": "The experiment did not measure this metric. It is not a zero.",
+    "B_task_rate": "The uiautomator2 fixed-task runner has 12/18 platform-task successes. The takeover, stale-observation, and stop-control cases are deliberately marked failed because the executor does not provide those protocol guarantees.",
+    "C_task_rate": "C's separately measured toolkit-specific run is one successful 5-screen suite. The full executor task rate is not attributed to C because it was not run with toolkit checks after every action.",
+    "A_scope": "A is a real Kotlin AccessibilityService probe, not a completed production runtime. Full A task and screenshot metrics were not claimed."
+  }
+}

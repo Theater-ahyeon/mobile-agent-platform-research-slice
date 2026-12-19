@@ -1,0 +1,17 @@
+<resources>
+    <item name="open_calculator" type="id" />
+    <item name="open_browser" type="id" />
+    <item name="open_notes" type="id" />
+    <item name="open_long_page" type="id" />
+    <item name="show_dialog" type="id" />
+    <item name="manual_takeover" type="id" />
+    <item name="intentional_failure" type="id" />
+    <item name="search_input" type="id" />
+    <item name="search_button" type="id" />
+    <item name="search_result" type="id" />
+    <item name="note_text" type="id" />
+    <item name="save_note" type="id" />
+    <item name="note_status" type="id" />
+    <item name="long_scroll" type="id" />
+    <item name="takeover_done" type="id" />
+</resources>

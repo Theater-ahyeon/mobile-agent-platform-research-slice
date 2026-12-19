@@ -1,0 +1,136 @@
+{
+  "architecture": "B_existing_uiautomator2",
+  "executor": "uiautomator2",
+  "device": {
+    "currentPackageName": "com.example.agentfixture",
+    "displayHeight": 2400,
+    "displayRotation": 0,
+    "displaySizeDpX": 411,
+    "displaySizeDpY": 914,
+    "displayWidth": 1080,
+    "productName": "sdk_phone64_x86_64",
+    "screenOn": true,
+    "sdkInt": 35,
+    "naturalOrientation": true
+  },
+  "runs": [
+    {
+      "task": "calculator",
+      "success": true,
+      "duration_ms": 6878.83,
+      "repetition": 1
+    },
+    {
+      "task": "browser_search",
+      "success": true,
+      "duration_ms": 6763.95,
+      "repetition": 1
+    },
+    {
+      "task": "notes",
+      "success": true,
+      "duration_ms": 6646.88,
+      "repetition": 1
+    },
+    {
+      "task": "long_page",
+      "success": true,
+      "duration_ms": 7503.14,
+      "repetition": 1
+    },
+    {
+      "task": "dialog",
+      "success": true,
+      "duration_ms": 8446.2,
+      "repetition": 1
+    },
+    {
+      "task": "takeover",
+      "functional_success": true,
+      "user_takeover_protocol": false,
+      "success": false,
+      "duration_ms": 5984.53,
+      "repetition": 1
+    },
+    {
+      "task": "failure_recovery",
+      "success": true,
+      "duration_ms": 25962.45,
+      "repetition": 1
+    },
+    {
+      "task": "stale_observation",
+      "old_action_blocked": false,
+      "success": false,
+      "duration_ms": 5852.52,
+      "repetition": 1
+    },
+    {
+      "task": "stop",
+      "stop_guard_enforced": false,
+      "success": false,
+      "duration_ms": 5533.43,
+      "repetition": 1
+    },
+    {
+      "task": "calculator",
+      "success": true,
+      "duration_ms": 6599.68,
+      "repetition": 2
+    },
+    {
+      "task": "browser_search",
+      "success": true,
+      "duration_ms": 6624.58,
+      "repetition": 2
+    },
+    {
+      "task": "notes",
+      "success": true,
+      "duration_ms": 6580.67,
+      "repetition": 2
+    },
+    {
+      "task": "long_page",
+      "success": true,
+      "duration_ms": 7444.79,
+      "repetition": 2
+    },
+    {
+      "task": "dialog",
+      "success": true,
+      "duration_ms": 8401.36,
+      "repetition": 2
+    },
+    {
+      "task": "takeover",
+      "functional_success": true,
+      "user_takeover_protocol": false,
+      "success": false,
+      "duration_ms": 5948.14,
+      "repetition": 2
+    },
+    {
+      "task": "failure_recovery",
+      "success": true,
+      "duration_ms": 26007.72,
+      "repetition": 2
+    },
+    {
+      "task": "stale_observation",
+      "old_action_blocked": false,
+      "success": false,
+      "duration_ms": 5858.7,
+      "repetition": 2
+    },
+    {
+      "task": "stop",
+      "stop_guard_enforced": false,
+      "success": false,
+      "duration_ms": 5634.25,
+      "repetition": 2
+    }
+  ],
+  "success_count": 12,
+  "run_count": 18
+}

@@ -1,0 +1,1875 @@
+{
+  "started_at": "2026-12-19T14:21:14.424926Z",
+  "device": {
+    "serial": "emulator-5554",
+    "model": "Android SDK built for x86_64",
+    "manufacturer": "unknown",
+    "release": "15",
+    "sdk": "35",
+    "abi": "x86_64"
+  },
+  "executor": {
+    "name": "agent_runtime_adb",
+    "version": "0.1.0"
+  },
+  "model": {
+    "name": "none",
+    "version": "deterministic-fixture"
+  },
+  "repetitions": 2,
+  "runs": [
+    {
+      "repetition": 1,
+      "task": "calculator",
+      "started_at": "2026-12-19T14:21:14.599942Z",
+      "duration_ms": 20093.79,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-4fd3c8585a66",
+          "observation_id": "496490f6871b564bdfd20567",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:17.242400Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "663dcffcc40c96cd6cb1d754",
+          "finished_at": "2026-12-19T14:21:20.669844Z",
+          "duration_ms": 3427.04
+        },
+        {
+          "action_id": "tap-891fab64e3bd",
+          "observation_id": "663dcffcc40c96cd6cb1d754",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_calculator"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Calculator"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:20.670364Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "eefcad791194e91a2f04",
+            "center": [
+              540,
+              421
+            ]
+          },
+          "after_observation_id": "707201c01860ccef130c600c",
+          "finished_at": "2026-12-19T14:21:23.477082Z",
+          "duration_ms": 2806.83
+        },
+        {
+          "action_id": "tap-7ababe0b4132",
+          "observation_id": "707201c01860ccef130c600c",
+          "action_type": "tap",
+          "target": {
+            "text": "2"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "screen_changed"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:23.477082Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "f6880c53ce4b1ae98571",
+            "center": [
+              166,
+              421
+            ]
+          },
+          "after_observation_id": "0cf30d7f64b414abb35515fa",
+          "finished_at": "2026-12-19T14:21:26.280832Z",
+          "duration_ms": 2803.48
+        },
+        {
+          "action_id": "tap-06e9fb62af39",
+          "observation_id": "0cf30d7f64b414abb35515fa",
+          "action_type": "tap",
+          "target": {
+            "text": "+"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "screen_changed"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:26.280832Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "d782dc5ea4e6c2d8f088",
+            "center": [
+              415,
+              421
+            ]
+          },
+          "after_observation_id": "7a028e8f3103f415fd7fdd14",
+          "finished_at": "2026-12-19T14:21:29.091450Z",
+          "duration_ms": 2810.55
+        },
+        {
+          "action_id": "tap-9726fccbac29",
+          "observation_id": "7a028e8f3103f415fd7fdd14",
+          "action_type": "tap",
+          "target": {
+            "text": "3"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "screen_changed"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:29.091982Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "422c10034e4477c4f060",
+            "center": [
+              664,
+              421
+            ]
+          },
+          "after_observation_id": "ec19507853ad61f115abff9a",
+          "finished_at": "2026-12-19T14:21:31.897946Z",
+          "duration_ms": 2806.12
+        },
+        {
+          "action_id": "tap-23974343307c",
+          "observation_id": "ec19507853ad61f115abff9a",
+          "action_type": "tap",
+          "target": {
+            "text": "="
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Result: 5"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:31.897946Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "3f597e9832a0235677ae",
+            "center": [
+              913,
+              421
+            ]
+          },
+          "after_observation_id": "f310c85ef368cbee6307207b",
+          "finished_at": "2026-12-19T14:21:34.693027Z",
+          "duration_ms": 2794.77
+        }
+      ],
+      "trace_path": "logs\\calculator-20261219T142114Z-0313b1df\\trace.json"
+    },
+    {
+      "repetition": 1,
+      "task": "browser_search",
+      "started_at": "2026-12-19T14:21:34.694027Z",
+      "duration_ms": 14072.29,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-7b07a49de136",
+          "observation_id": "5554ae22fea627f2fbe90181",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:37.078746Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "9b92014bdf4515f5d8ae05e5",
+          "finished_at": "2026-12-19T14:21:40.408753Z",
+          "duration_ms": 3329.56
+        },
+        {
+          "action_id": "tap-9069c4983e2d",
+          "observation_id": "9b92014bdf4515f5d8ae05e5",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_browser"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Browser"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:40.408753Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "69d8b44439e1a5a51098",
+            "center": [
+              540,
+              547
+            ]
+          },
+          "after_observation_id": "af7ce4b999b227a1e123463a",
+          "finished_at": "2026-12-19T14:21:43.198570Z",
+          "duration_ms": 2789.86
+        },
+        {
+          "action_id": "input_text-f3ddf3e178eb",
+          "observation_id": "af7ce4b999b227a1e123463a",
+          "action_type": "input_text",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/search_input"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "agent reliability"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:43.198570Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "d947f0bec2d834c55b07"
+          },
+          "after_observation_id": "463af416ffd531225e1f77f2",
+          "finished_at": "2026-12-19T14:21:45.939097Z",
+          "duration_ms": 2741.02
+        },
+        {
+          "action_id": "tap-331022469298",
+          "observation_id": "463af416ffd531225e1f77f2",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/search_button"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "Search result for: agent reliability"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:45.940612Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "87f61bdfdf246f138f95",
+            "center": [
+              540,
+              392
+            ]
+          },
+          "after_observation_id": "a7e378cac621f5510b05b39a",
+          "finished_at": "2026-12-19T14:21:48.766163Z",
+          "duration_ms": 2826.05
+        }
+      ],
+      "trace_path": "logs\\browser_search-20261219T142134Z-b341a9b5\\trace.json"
+    },
+    {
+      "repetition": 1,
+      "task": "notes",
+      "started_at": "2026-12-19T14:21:48.767168Z",
+      "duration_ms": 14089.39,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-308bcf4e224b",
+          "observation_id": "c4392289ce4398f0c6cebc83",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:51.175529Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "cba398b34d65d05f132b0783",
+          "finished_at": "2026-12-19T14:21:54.531193Z",
+          "duration_ms": 3356.09
+        },
+        {
+          "action_id": "tap-fd30ec1cd68a",
+          "observation_id": "cba398b34d65d05f132b0783",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_notes"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Notes"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:54.532194Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "c4e68e1fc89cf3f5d3e2",
+            "center": [
+              540,
+              673
+            ]
+          },
+          "after_observation_id": "d9a286ef777c1ff1beea392b",
+          "finished_at": "2026-12-19T14:21:57.322226Z",
+          "duration_ms": 2790.5
+        },
+        {
+          "action_id": "input_text-b3d34caed106",
+          "observation_id": "d9a286ef777c1ff1beea392b",
+          "action_type": "input_text",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/note_text"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "agent trace note"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:21:57.322226Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "aafb163fc753fb9ef8ad"
+          },
+          "after_observation_id": "b3bd9bf21085d04470916483",
+          "finished_at": "2026-12-19T14:22:00.027149Z",
+          "duration_ms": 2704.26
+        },
+        {
+          "action_id": "tap-e3c2cd754f60",
+          "observation_id": "b3bd9bf21085d04470916483",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/save_note"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "Saved note: agent trace note"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:00.027149Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "33661b000d547ef81ee2",
+            "center": [
+              540,
+              392
+            ]
+          },
+          "after_observation_id": "0f160252e6589db513f4708d",
+          "finished_at": "2026-12-19T14:22:02.856091Z",
+          "duration_ms": 2829.12
+        }
+      ],
+      "trace_path": "logs\\notes-20261219T142148Z-648b7312\\trace.json"
+    },
+    {
+      "repetition": 1,
+      "task": "long_page",
+      "started_at": "2026-12-19T14:22:02.857091Z",
+      "duration_ms": 11917.85,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-30288c600aee",
+          "observation_id": "19ce014661cbf878a1f721a7",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:05.254889Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "9f7f39789366d6341c62c8be",
+          "finished_at": "2026-12-19T14:22:08.633374Z",
+          "duration_ms": 3378.44
+        },
+        {
+          "action_id": "tap-74aef0cda320",
+          "observation_id": "9f7f39789366d6341c62c8be",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_long_page"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Long Page"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:08.633374Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "01e6b2f5ef8dd8013f86",
+            "center": [
+              540,
+              799
+            ]
+          },
+          "after_observation_id": "5f28321acfe884ac433744e5",
+          "finished_at": "2026-12-19T14:22:11.429654Z",
+          "duration_ms": 2796.14
+        },
+        {
+          "action_id": "scroll-a4cc506ecba9",
+          "observation_id": "5f28321acfe884ac433744e5",
+          "action_type": "scroll",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/long_scroll"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "screen_changed"
+              },
+              {
+                "type": "text_present",
+                "text": "Target phrase: MA_TARGET_24"
+              }
+            ]
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:11.429654Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "3e7b1c79ee3959fc8b03",
+            "direction": "down"
+          },
+          "after_observation_id": "d1606b5a74e82137071e078a",
+          "finished_at": "2026-12-19T14:22:14.774854Z",
+          "duration_ms": 3344.48
+        }
+      ],
+      "trace_path": "logs\\long_page-20261219T142202Z-12f2808d\\trace.json"
+    },
+    {
+      "repetition": 1,
+      "task": "dialog",
+      "started_at": "2026-12-19T14:22:14.776082Z",
+      "duration_ms": 14478.23,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-5c9d86e203c2",
+          "observation_id": "b97f4ac60f8af985a9dd131b",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:17.205116Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "803a687ceb18d1d27510a80b",
+          "finished_at": "2026-12-19T14:22:20.569830Z",
+          "duration_ms": 3364.01
+        },
+        {
+          "action_id": "tap-7f73a26e6cc6",
+          "observation_id": "803a687ceb18d1d27510a80b",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/show_dialog"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Dialog Page"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:20.569830Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "8048f616e7cbb03ff6b2",
+            "center": [
+              540,
+              925
+            ]
+          },
+          "after_observation_id": "63ce32d84daa255c6a946ad8",
+          "finished_at": "2026-12-19T14:22:23.391845Z",
+          "duration_ms": 2821.81
+        },
+        {
+          "action_id": "tap-98f49eae969a",
+          "observation_id": "63ce32d84daa255c6a946ad8",
+          "action_type": "tap",
+          "target": {
+            "text": "SHOW CONFIRMATION"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Confirm test change"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:23.392513Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "147ee70dc115ac390fda",
+            "center": [
+              540,
+              421
+            ]
+          },
+          "after_observation_id": "bc586e985c7bed378ff70cef",
+          "finished_at": "2026-12-19T14:22:26.479799Z",
+          "duration_ms": 3087.47
+        },
+        {
+          "action_id": "tap-143662bfbfde",
+          "observation_id": "bc586e985c7bed378ff70cef",
+          "action_type": "tap",
+          "target": {
+            "text": "CANCEL"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_absent",
+            "text": "Confirm test change"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:26.479799Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "4744b19861b2b715956d",
+            "center": [
+              655,
+              1301
+            ]
+          },
+          "after_observation_id": "f8dba6e15dd9ec9cc9042592",
+          "finished_at": "2026-12-19T14:22:29.253882Z",
+          "duration_ms": 2773.61
+        }
+      ],
+      "trace_path": "logs\\dialog-20261219T142214Z-e9ae65f2\\trace.json"
+    },
+    {
+      "repetition": 1,
+      "task": "takeover",
+      "started_at": "2026-12-19T14:22:29.254882Z",
+      "duration_ms": 15785.74,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-a631e766cdce",
+          "observation_id": "71343dc3c2a184b194786b43",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:31.658538Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "ea581d84ef4c9beabba45649",
+          "finished_at": "2026-12-19T14:22:35.003269Z",
+          "duration_ms": 3345.16
+        },
+        {
+          "action_id": "tap-a6d1cff37f21",
+          "observation_id": "ea581d84ef4c9beabba45649",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/manual_takeover"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Agent paused. A user may complete this step."
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:35.003269Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "25d0f80eacf8aabd08e8",
+            "center": [
+              540,
+              1051
+            ]
+          },
+          "after_observation_id": "264bb91c10206aa086b15e66",
+          "finished_at": "2026-12-19T14:22:37.779099Z",
+          "duration_ms": 2775.39
+        },
+        {
+          "action_id": "handoff-ad1800e67337",
+          "observation_id": "264bb91c10206aa086b15e66",
+          "action_type": "handoff",
+          "target": {},
+          "precondition": null,
+          "postcondition": null,
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:37.779099Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "paused": true
+          },
+          "after_observation_id": "73b6e7ce3634b089368d8b4a",
+          "finished_at": "2026-12-19T14:22:40.017283Z",
+          "duration_ms": 2238.31
+        },
+        {
+          "action_id": "user-tap",
+          "execution_result": "user_executed",
+          "node_id": "90bcee652e51eb307919",
+          "after_observation_id": "72ba8f8ee537faf80ce87c5b"
+        },
+        {
+          "action_id": "resume-1",
+          "observation_id": "72ba8f8ee537faf80ce87c5b",
+          "action_type": "resume",
+          "target": {},
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Manual Takeover Complete"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:42.812111Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "paused": false
+          },
+          "after_observation_id": "32eb2bfc159b6af9dde10aec",
+          "finished_at": "2026-12-19T14:22:45.040622Z",
+          "duration_ms": 2227.83
+        }
+      ],
+      "trace_path": "logs\\takeover-20261219T142229Z-81c3e119\\trace.json"
+    },
+    {
+      "repetition": 1,
+      "task": "failure_recovery",
+      "started_at": "2026-12-19T14:22:45.041667Z",
+      "duration_ms": 11276.46,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-3291a77731fa",
+          "observation_id": "58e38ae5bf19c8cff090c493",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:47.434827Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "e316ea58d499eccc8b9d8745",
+          "finished_at": "2026-12-19T14:22:50.732391Z",
+          "duration_ms": 3297.37
+        },
+        {
+          "action_id": "tap-e58e8b159751",
+          "observation_id": "e316ea58d499eccc8b9d8745",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/intentional_failure"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Failure state is visible after the intentional action."
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:50.732391Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "2787eb3d88e5a5d06a29",
+            "center": [
+              540,
+              1177
+            ]
+          },
+          "after_observation_id": "297a9d158bbfc0d29f438d5c",
+          "finished_at": "2026-12-19T14:22:53.499934Z",
+          "duration_ms": 2767.76
+        },
+        {
+          "action_id": "tap-524003ff9e36",
+          "observation_id": "297a9d158bbfc0d29f438d5c",
+          "action_type": "tap",
+          "target": {
+            "text": "Missing control"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "never appears"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:53.499934Z",
+          "execution_result": "failed",
+          "verification_result": "unknown",
+          "precondition_result": "passed",
+          "error": "LookupError: Target not found in observation 297a9d158bbfc0d29f438d5c: {'text': 'Missing control'}",
+          "requires_user": true,
+          "finished_at": "2026-12-19T14:22:53.500934Z",
+          "duration_ms": 0.14
+        },
+        {
+          "action_id": "tap-f691654faa2c",
+          "observation_id": "297a9d158bbfc0d29f438d5c",
+          "action_type": "tap",
+          "target": {
+            "text": "RETRY CORRECTLY"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Recovery succeeded"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:22:53.500934Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "77b31d1afbc237d08a74",
+            "center": [
+              540,
+              477
+            ]
+          },
+          "after_observation_id": "8af821fe89c78f35d2dab6f9",
+          "finished_at": "2026-12-19T14:22:56.317785Z",
+          "duration_ms": 2816.72
+        }
+      ],
+      "failure_observed": true,
+      "recovered": true,
+      "trace_path": "logs\\failure_recovery-20261219T142245Z-eda7ccac\\trace.json"
+    },
+    {
+      "repetition": 1,
+      "task": "stale_observation",
+      "started_at": "2026-12-19T14:22:56.318784Z",
+      "duration_ms": 8526.64,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "tap-82790eaaa4a4",
+          "observation_id": "1159220b45d2ebad39ca706d",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_browser"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Browser"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:02.061401Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "69d8b44439e1a5a51098",
+            "center": [
+              540,
+              547
+            ]
+          },
+          "after_observation_id": "076951575d9190d0d14fce45",
+          "finished_at": "2026-12-19T14:23:04.844888Z",
+          "duration_ms": 2783.0
+        },
+        {
+          "action_id": "tap-82790eaaa4a4",
+          "observation_id": "1159220b45d2ebad39ca706d",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_browser"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Browser"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:04.844888Z",
+          "execution_result": "stale_observation",
+          "verification_result": "not_run",
+          "error": "Action observation_id does not match current observation",
+          "finished_at": "2026-12-19T14:23:04.844888Z",
+          "duration_ms": 0.02
+        }
+      ],
+      "old_action_blocked": true,
+      "trace_path": "logs\\stale_observation-20261219T142256Z-8b36f8cf\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "calculator",
+      "started_at": "2026-12-19T14:23:04.845892Z",
+      "duration_ms": 19741.42,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-5622153d07f9",
+          "observation_id": "0d1c178a2a6c1d7010811e9b",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:07.251872Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "76e88ebac708dd4eabe338fb",
+          "finished_at": "2026-12-19T14:23:10.589509Z",
+          "duration_ms": 3338.09
+        },
+        {
+          "action_id": "tap-b0712f679b09",
+          "observation_id": "76e88ebac708dd4eabe338fb",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_calculator"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Calculator"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:10.590510Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "eefcad791194e91a2f04",
+            "center": [
+              540,
+              421
+            ]
+          },
+          "after_observation_id": "beb4ea833d24b7b849b9fe08",
+          "finished_at": "2026-12-19T14:23:13.372171Z",
+          "duration_ms": 2781.54
+        },
+        {
+          "action_id": "tap-8449209adf3a",
+          "observation_id": "beb4ea833d24b7b849b9fe08",
+          "action_type": "tap",
+          "target": {
+            "text": "2"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "screen_changed"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:13.372171Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "f6880c53ce4b1ae98571",
+            "center": [
+              166,
+              421
+            ]
+          },
+          "after_observation_id": "a82df4de901e22c5ee8ad90c",
+          "finished_at": "2026-12-19T14:23:16.161798Z",
+          "duration_ms": 2789.39
+        },
+        {
+          "action_id": "tap-82e62c8e8be4",
+          "observation_id": "a82df4de901e22c5ee8ad90c",
+          "action_type": "tap",
+          "target": {
+            "text": "+"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "screen_changed"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:16.161798Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "d782dc5ea4e6c2d8f088",
+            "center": [
+              415,
+              421
+            ]
+          },
+          "after_observation_id": "410310d24c4a7425466fba07",
+          "finished_at": "2026-12-19T14:23:18.989500Z",
+          "duration_ms": 2827.51
+        },
+        {
+          "action_id": "tap-a323b69c4628",
+          "observation_id": "410310d24c4a7425466fba07",
+          "action_type": "tap",
+          "target": {
+            "text": "3"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "screen_changed"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:18.989500Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "422c10034e4477c4f060",
+            "center": [
+              664,
+              421
+            ]
+          },
+          "after_observation_id": "5e5b3f19c2ff3d45e3d99e03",
+          "finished_at": "2026-12-19T14:23:21.794730Z",
+          "duration_ms": 2805.29
+        },
+        {
+          "action_id": "tap-5faad81a1c26",
+          "observation_id": "5e5b3f19c2ff3d45e3d99e03",
+          "action_type": "tap",
+          "target": {
+            "text": "="
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Result: 5"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:21.794730Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "3f597e9832a0235677ae",
+            "center": [
+              913,
+              421
+            ]
+          },
+          "after_observation_id": "957f249a72085a0e8f67612c",
+          "finished_at": "2026-12-19T14:23:24.585909Z",
+          "duration_ms": 2791.03
+        }
+      ],
+      "trace_path": "logs\\calculator-20261219T142304Z-d8d5f60b\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "browser_search",
+      "started_at": "2026-12-19T14:23:24.588356Z",
+      "duration_ms": 14215.17,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-a0879d6d4e07",
+          "observation_id": "6debf00ff453e794e56dfcd6",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:26.988424Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "b76b14aa4f8029dc2ca52327",
+          "finished_at": "2026-12-19T14:23:30.402469Z",
+          "duration_ms": 3413.24
+        },
+        {
+          "action_id": "tap-6178fb618744",
+          "observation_id": "b76b14aa4f8029dc2ca52327",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_browser"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Browser"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:30.402469Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "69d8b44439e1a5a51098",
+            "center": [
+              540,
+              547
+            ]
+          },
+          "after_observation_id": "c0b61f0ab54615ccaa7f62b6",
+          "finished_at": "2026-12-19T14:23:33.228743Z",
+          "duration_ms": 2826.36
+        },
+        {
+          "action_id": "input_text-d03fbdf71482",
+          "observation_id": "c0b61f0ab54615ccaa7f62b6",
+          "action_type": "input_text",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/search_input"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "agent reliability"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:33.228743Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "d947f0bec2d834c55b07"
+          },
+          "after_observation_id": "9082b9d0f04dbd5d9cdc5e6f",
+          "finished_at": "2026-12-19T14:23:35.946938Z",
+          "duration_ms": 2717.61
+        },
+        {
+          "action_id": "tap-85153320daf4",
+          "observation_id": "9082b9d0f04dbd5d9cdc5e6f",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/search_button"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "Search result for: agent reliability"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:35.946938Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "87f61bdfdf246f138f95",
+            "center": [
+              540,
+              392
+            ]
+          },
+          "after_observation_id": "f1788d296e85c394a6cecade",
+          "finished_at": "2026-12-19T14:23:38.801589Z",
+          "duration_ms": 2854.81
+        }
+      ],
+      "trace_path": "logs\\browser_search-20261219T142324Z-95fad703\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "notes",
+      "started_at": "2026-12-19T14:23:38.804130Z",
+      "duration_ms": 14257.32,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-d0b82a5212bd",
+          "observation_id": "2204a3cbd43bc7f6b8d0b3eb",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:41.252172Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "213966df721f1643ee4e7130",
+          "finished_at": "2026-12-19T14:23:44.675740Z",
+          "duration_ms": 3423.83
+        },
+        {
+          "action_id": "tap-06f35f81dda8",
+          "observation_id": "213966df721f1643ee4e7130",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_notes"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Notes"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:44.675740Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "c4e68e1fc89cf3f5d3e2",
+            "center": [
+              540,
+              673
+            ]
+          },
+          "after_observation_id": "056cee12d5cbde54fc128c2f",
+          "finished_at": "2026-12-19T14:23:47.461582Z",
+          "duration_ms": 2785.04
+        },
+        {
+          "action_id": "input_text-984a4b265b4a",
+          "observation_id": "056cee12d5cbde54fc128c2f",
+          "action_type": "input_text",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/note_text"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "agent trace note"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:47.461582Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "aafb163fc753fb9ef8ad"
+          },
+          "after_observation_id": "ba9c1062e1d3788c02676b11",
+          "finished_at": "2026-12-19T14:23:50.204294Z",
+          "duration_ms": 2742.81
+        },
+        {
+          "action_id": "tap-8f6c2af8220e",
+          "observation_id": "ba9c1062e1d3788c02676b11",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/save_note"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_contains",
+            "text": "Saved note: agent trace note"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:50.204294Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "33661b000d547ef81ee2",
+            "center": [
+              540,
+              392
+            ]
+          },
+          "after_observation_id": "984ed4dfac5256897f2c78da",
+          "finished_at": "2026-12-19T14:23:53.060671Z",
+          "duration_ms": 2856.14
+        }
+      ],
+      "trace_path": "logs\\notes-20261219T142338Z-3a8b8b73\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "long_page",
+      "started_at": "2026-12-19T14:23:53.061672Z",
+      "duration_ms": 11917.76,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-69a38449d737",
+          "observation_id": "048d617a9974e97dc252a13e",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:55.466671Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "d5c6ae317ad8e1c5151aee6f",
+          "finished_at": "2026-12-19T14:23:58.817059Z",
+          "duration_ms": 3350.57
+        },
+        {
+          "action_id": "tap-5b6d0a1784a3",
+          "observation_id": "d5c6ae317ad8e1c5151aee6f",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_long_page"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Long Page"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:23:58.817582Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "01e6b2f5ef8dd8013f86",
+            "center": [
+              540,
+              799
+            ]
+          },
+          "after_observation_id": "6bfe0537161689fd8e3c3d90",
+          "finished_at": "2026-12-19T14:24:01.624760Z",
+          "duration_ms": 2807.29
+        },
+        {
+          "action_id": "scroll-746fbe262bbe",
+          "observation_id": "6bfe0537161689fd8e3c3d90",
+          "action_type": "scroll",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/long_scroll"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "screen_changed"
+              },
+              {
+                "type": "text_present",
+                "text": "Target phrase: MA_TARGET_24"
+              }
+            ]
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:01.624760Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "3e7b1c79ee3959fc8b03",
+            "direction": "down"
+          },
+          "after_observation_id": "1fde8b6fc53d92a0701e6dd0",
+          "finished_at": "2026-12-19T14:24:04.978821Z",
+          "duration_ms": 3353.78
+        }
+      ],
+      "trace_path": "logs\\long_page-20261219T142353Z-3d68a973\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "dialog",
+      "started_at": "2026-12-19T14:24:04.980324Z",
+      "duration_ms": 14167.03,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-98f38d8ee30c",
+          "observation_id": "7206845dd4158cc6bb2fe516",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:07.401051Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "d72fb15f260378f40542a4a7",
+          "finished_at": "2026-12-19T14:24:10.767552Z",
+          "duration_ms": 3366.37
+        },
+        {
+          "action_id": "tap-ffbd22f27a76",
+          "observation_id": "d72fb15f260378f40542a4a7",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/show_dialog"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Dialog Page"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:10.767552Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "8048f616e7cbb03ff6b2",
+            "center": [
+              540,
+              925
+            ]
+          },
+          "after_observation_id": "ceedbbcabd7ad1b5b391bf2f",
+          "finished_at": "2026-12-19T14:24:13.543776Z",
+          "duration_ms": 2775.78
+        },
+        {
+          "action_id": "tap-a2b9fd2525fa",
+          "observation_id": "ceedbbcabd7ad1b5b391bf2f",
+          "action_type": "tap",
+          "target": {
+            "text": "SHOW CONFIRMATION"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Confirm test change"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:13.543776Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "147ee70dc115ac390fda",
+            "center": [
+              540,
+              421
+            ]
+          },
+          "after_observation_id": "7dadc62d1fc42da1a1a09800",
+          "finished_at": "2026-12-19T14:24:16.376666Z",
+          "duration_ms": 2832.48
+        },
+        {
+          "action_id": "tap-0fa2c0b51953",
+          "observation_id": "7dadc62d1fc42da1a1a09800",
+          "action_type": "tap",
+          "target": {
+            "text": "CANCEL"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_absent",
+            "text": "Confirm test change"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:16.376666Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "4744b19861b2b715956d",
+            "center": [
+              655,
+              1301
+            ]
+          },
+          "after_observation_id": "7c181b13c91cd73eb153865a",
+          "finished_at": "2026-12-19T14:24:19.146717Z",
+          "duration_ms": 2769.74
+        }
+      ],
+      "trace_path": "logs\\dialog-20261219T142405Z-68fe2d91\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "takeover",
+      "started_at": "2026-12-19T14:24:19.148303Z",
+      "duration_ms": 15796.39,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-7ddc11a44cb6",
+          "observation_id": "b6c4507aef306480d7ed501f",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:21.549681Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "2e347b39ca6673e9daf7a2ea",
+          "finished_at": "2026-12-19T14:24:24.877924Z",
+          "duration_ms": 3327.65
+        },
+        {
+          "action_id": "tap-e5f22fd0aa85",
+          "observation_id": "2e347b39ca6673e9daf7a2ea",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/manual_takeover"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Agent paused. A user may complete this step."
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:24.877924Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "25d0f80eacf8aabd08e8",
+            "center": [
+              540,
+              1051
+            ]
+          },
+          "after_observation_id": "8a549f1e5ab307ec276500f1",
+          "finished_at": "2026-12-19T14:24:27.642668Z",
+          "duration_ms": 2764.66
+        },
+        {
+          "action_id": "handoff-02e9089dcf62",
+          "observation_id": "8a549f1e5ab307ec276500f1",
+          "action_type": "handoff",
+          "target": {},
+          "precondition": null,
+          "postcondition": null,
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:27.642668Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "paused": true
+          },
+          "after_observation_id": "713c474629a4a8b1fa72c958",
+          "finished_at": "2026-12-19T14:24:29.871838Z",
+          "duration_ms": 2228.42
+        },
+        {
+          "action_id": "user-tap",
+          "execution_result": "user_executed",
+          "node_id": "90bcee652e51eb307919",
+          "after_observation_id": "d4e7ccff3fe20f1c52d0039e"
+        },
+        {
+          "action_id": "resume-1",
+          "observation_id": "d4e7ccff3fe20f1c52d0039e",
+          "action_type": "resume",
+          "target": {},
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Manual Takeover Complete"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:32.695583Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "paused": false
+          },
+          "after_observation_id": "f1903a433a16881eae822f3b",
+          "finished_at": "2026-12-19T14:24:34.944377Z",
+          "duration_ms": 2248.2
+        }
+      ],
+      "trace_path": "logs\\takeover-20261219T142419Z-125433ae\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "failure_recovery",
+      "started_at": "2026-12-19T14:24:34.944904Z",
+      "duration_ms": 11388.77,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "open_app-4bb4288ec375",
+          "observation_id": "49facdd6af4b8c0559fc168d",
+          "action_type": "open_app",
+          "target": {
+            "package": "com.example.agentfixture"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "package_is",
+            "package": "com.example.agentfixture"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:37.362956Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "package": "com.example.agentfixture"
+          },
+          "after_observation_id": "9a992ad4598f982ebea1de1a",
+          "finished_at": "2026-12-19T14:24:40.731927Z",
+          "duration_ms": 3369.45
+        },
+        {
+          "action_id": "tap-9e4b76424f14",
+          "observation_id": "9a992ad4598f982ebea1de1a",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/intentional_failure"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Failure state is visible after the intentional action."
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:40.731927Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "2787eb3d88e5a5d06a29",
+            "center": [
+              540,
+              1177
+            ]
+          },
+          "after_observation_id": "c1f451b754499919469e37c8",
+          "finished_at": "2026-12-19T14:24:43.526760Z",
+          "duration_ms": 2794.25
+        },
+        {
+          "action_id": "tap-23bab201e53b",
+          "observation_id": "c1f451b754499919469e37c8",
+          "action_type": "tap",
+          "target": {
+            "text": "Missing control"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "never appears"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:43.526760Z",
+          "execution_result": "failed",
+          "verification_result": "unknown",
+          "precondition_result": "passed",
+          "error": "LookupError: Target not found in observation c1f451b754499919469e37c8: {'text': 'Missing control'}",
+          "requires_user": true,
+          "finished_at": "2026-12-19T14:24:43.526760Z",
+          "duration_ms": 0.13
+        },
+        {
+          "action_id": "tap-cc846685023d",
+          "observation_id": "c1f451b754499919469e37c8",
+          "action_type": "tap",
+          "target": {
+            "text": "RETRY CORRECTLY"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Recovery succeeded"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:43.526760Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "77b31d1afbc237d08a74",
+            "center": [
+              540,
+              477
+            ]
+          },
+          "after_observation_id": "341956ec9370c20934b72d8d",
+          "finished_at": "2026-12-19T14:24:46.333609Z",
+          "duration_ms": 2806.14
+        }
+      ],
+      "failure_observed": true,
+      "recovered": true,
+      "trace_path": "logs\\failure_recovery-20261219T142434Z-1ad137aa\\trace.json"
+    },
+    {
+      "repetition": 2,
+      "task": "stale_observation",
+      "started_at": "2026-12-19T14:24:46.334648Z",
+      "duration_ms": 8506.41,
+      "success": true,
+      "steps": [
+        {
+          "action_id": "tap-db35f482a9b8",
+          "observation_id": "764be0eb446f5a6595dcece1",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_browser"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Browser"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:52.068455Z",
+          "execution_result": "succeeded",
+          "verification_result": "passed",
+          "precondition_result": "passed",
+          "execution_detail": {
+            "node_id": "69d8b44439e1a5a51098",
+            "center": [
+              540,
+              547
+            ]
+          },
+          "after_observation_id": "954deac4b70078b55ad006cb",
+          "finished_at": "2026-12-19T14:24:54.839492Z",
+          "duration_ms": 2771.2
+        },
+        {
+          "action_id": "tap-db35f482a9b8",
+          "observation_id": "764be0eb446f5a6595dcece1",
+          "action_type": "tap",
+          "target": {
+            "resource_id": "com.example.agentfixture:id/open_browser"
+          },
+          "precondition": null,
+          "postcondition": {
+            "type": "text_present",
+            "text": "Browser"
+          },
+          "risk_level": "low",
+          "timeout": 30,
+          "started_at": "2026-12-19T14:24:54.839492Z",
+          "execution_result": "stale_observation",
+          "verification_result": "not_run",
+          "error": "Action observation_id does not match current observation",
+          "finished_at": "2026-12-19T14:24:54.839492Z",
+          "duration_ms": 0.02
+        }
+      ],
+      "old_action_blocked": true,
+      "trace_path": "logs\\stale_observation-20261219T142446Z-e332586d\\trace.json"
+    }
+  ],
+  "finished_at": "2026-12-19T14:24:54.841020Z",
+  "success_count": 16,
+  "run_count": 16
+}

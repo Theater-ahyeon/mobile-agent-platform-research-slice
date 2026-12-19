@@ -1,0 +1,55 @@
+{
+  "architecture": "C_toolkit_first",
+  "timestamp": "2026-12-19T13:08:50.780269Z",
+  "first_effective_action_ms": 658.44,
+  "task_duration_ms": 24607.88,
+  "checks": {
+    "home": {
+      "package": "com.example.agentfixture",
+      "node_count": 15,
+      "expected_id_present": true,
+      "has_text_labels": true,
+      "has_input": false,
+      "has_scrollable": false,
+      "duplicate_resource_ids": 0
+    },
+    "browser": {
+      "package": "com.example.agentfixture",
+      "node_count": 11,
+      "expected_id_present": true,
+      "has_text_labels": true,
+      "has_input": true,
+      "has_scrollable": false,
+      "duplicate_resource_ids": 0
+    },
+    "notes": {
+      "package": "com.example.agentfixture",
+      "node_count": 11,
+      "expected_id_present": true,
+      "has_text_labels": true,
+      "has_input": true,
+      "has_scrollable": false,
+      "duplicate_resource_ids": 0
+    },
+    "long_page_before_scroll": {
+      "package": "com.example.agentfixture",
+      "node_count": 24,
+      "expected_id_present": true,
+      "has_text_labels": true,
+      "has_input": false,
+      "has_scrollable": true,
+      "duplicate_resource_ids": 0
+    },
+    "long_page_after_scroll": {
+      "package": "com.example.agentfixture",
+      "node_count": 25,
+      "expected_id_present": true,
+      "has_text_labels": true,
+      "has_input": false,
+      "has_scrollable": true,
+      "duplicate_resource_ids": 0,
+      "target_phrase_present": true
+    }
+  },
+  "success": true
+}

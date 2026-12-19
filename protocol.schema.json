@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/mobile-agent-platform/action.schema.json",
+  "title": "Mobile Agent Runtime Action",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["action_id", "observation_id", "type", "target", "precondition", "postcondition", "risk_level", "timeout"],
+  "properties": {
+    "action_id": {"type": "string", "minLength": 1},
+    "observation_id": {"type": ["string", "null"]},
+    "type": {"enum": ["observe", "tap", "input_text", "scroll", "back", "open_app", "wait", "handoff", "resume", "stop"]},
+    "target": {"type": "object"},
+    "precondition": {"type": ["object", "null"]},
+    "postcondition": {"type": ["object", "null"]},
+    "risk_level": {"enum": ["low", "medium", "high", "critical"]},
+    "timeout": {"type": "number", "exclusiveMinimum": 0},
+    "execution_result": {"type": "string"},
+    "verification_result": {"enum": ["not_started", "not_run", "passed", "failed", "unknown"]}
+  }
+}

@@ -1,0 +1,12 @@
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.venv/
+logs/
+build/
+dist/
+*.apk
+*.aab
+*.keystore
+reports/*.html
+E:/
