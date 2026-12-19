@@ -2,8 +2,9 @@
 __pycache__/
 *.py[cod]
 .venv/
+**/.gradle/
+**/build/
 logs/
-build/
 dist/
 *.apk
 *.aab

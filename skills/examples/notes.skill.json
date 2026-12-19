@@ -1,0 +1,54 @@
+{
+  "manifest": {
+    "skill_id": "create-note",
+    "name": "Create a note",
+    "version": "1.0.0",
+    "description": "Create a text note in a compatible notes application.",
+    "parameters": {
+      "text": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "permissions": [
+      "ui.read",
+      "ui.input",
+      "ui.write.notes"
+    ],
+    "success_conditions": [
+      {
+        "type": "text_contains",
+        "text": "Saved"
+      }
+    ],
+    "failure_conditions": [
+      {
+        "type": "text_present",
+        "text": "Error"
+      }
+    ],
+    "takeover_conditions": [
+      {
+        "type": "user_confirmation_required"
+      }
+    ],
+    "actions": [
+      {
+        "type": "input_text",
+        "target": {
+          "resource_id": "notes:id/editor"
+        }
+      },
+      {
+        "type": "tap",
+        "target": {
+          "resource_id": "notes:id/save"
+        }
+      }
+    ],
+    "publisher": "local-development",
+    "created_at": "2026-12-19T00:00:00Z"
+  },
+  "signature_algorithm": "hmac-sha256-local-v1",
+  "signature": "29413cbbeee253b27b2e095676ecde442ce48eb0b9625a4ccfeb3b8e7721f72d"
+}

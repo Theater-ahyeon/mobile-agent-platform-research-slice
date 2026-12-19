@@ -23,7 +23,7 @@
 | 是否先做 Agent-Ready Toolkit | 采用 | toolkit suite 在 5 个页面状态上通过 stable ID、输入框、scrollable 容器和目标文本检查。它直接服务开发者，并且可以复用同一 observation 格式 |
 | 是否把模型输出视为执行事实 | 否 | 直接 ADB trace 把 execution_result 和 verification_result 分开。故意失败和 unknown 路径均被记录 |
 | 是否允许旧 observation 的坐标或控件号继续执行 | 否 | 旧 action 1/1 被 reference runtime 拒绝。uiautomator2 原生执行器 2/2 放行旧坐标，证明 guard 必须在平台层 |
-| 是否现在加入 OCR、MediaProjection、Shizuku、MCP、Skill Registry | 延后 | 本轮没有覆盖这些能力的可运行指标。它们不应先于 verifier、trace 和 local policy |
+| 是否现在加入 Gateway、MCP、Skill Registry、Replay 和 Workbench | 已加入平台基线 | 它们现在都复用同一 Runtime、trace 和 local policy。MediaProjection、OCR、Shizuku 仍等待设备级实验 |
 
 ## 为什么 B 和 C 胜出
 
@@ -58,14 +58,21 @@ Toolkit-first 在开发者交付面上更直接。它可以检查稳定 ID、输
 - 设备事实轨迹、截图、XML、动作、用户动作和恢复路径记录。
 - Toolkit 的稳定 ID、语义标签、输入框、列表、滚动、状态变化和任务兼容性规则。
 
-## 延后能力
+## 已实现的终态基线
+
+- Gateway 的 HTTP、WebSocket、MCP stdio 和 CLI 入口
+- Kernel 的 model router、planning model seam、step limit 和用户等待状态
+- Skill Registry 的 manifest、权限、版本、条件和本地签名导入
+- Trace dry-run、观察帧差异和静态 HTML Workbench
+- Toolkit JSON/Markdown 报告、Gradle task plugin 源码和 GitHub Actions
+
+## 仍需设备级扩展
 
 - MediaProjection 和后台屏通道
 - OCR 质量层和视觉 fallback
-- MCP、HTTP、WebSocket、CLI 多协议 Gateway
-- Workbench 实时 UI、差异比较和回放 UI
-- Gradle Lint 插件、GitHub Actions 和 HTML 报告模板
-- Skill Registry、签名、社区发布和版本分发
+- Workbench 的实时屏幕流和交互式远程控制
+- Gradle Lint API 的 Android Studio 集成验证
+- Skill Registry 的远程社区发布和公钥签名基础设施
 - Shizuku、ADB 增强通道和厂商特有后台能力
 
 ## 被实验否定的假设
@@ -100,4 +107,4 @@ Toolkit-first 在开发者交付面上更直接。它可以检查稳定 ID、输
 
 另一个弯路是把 AccessibilityService 作为默认终态实现，而没有先用成熟 executor 验证协议和评测。独立 AccessibilityService 值得保留，却应当先作为可替换 adapter 和 API 35 probe，而不是承担全部设备兼容性工作。
 
-证据索引见 SOURCE_EVIDENCE.md、EXPERIMENTS.md 和 data/raw/architecture_comparison.json。源码链接也收录在 SOURCE_EVIDENCE.md。
+证据索引见 SOURCE_EVIDENCE.md、EXPERIMENTS.md、data/raw/architecture_comparison.json 和终态模块的自动化测试。源码链接也收录在 SOURCE_EVIDENCE.md。

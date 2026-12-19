@@ -5,10 +5,16 @@
 ## 当前交付
 
 - agent_runtime/ 提供观察、目标定位、动作执行、本地安全策略、后置条件和完整轨迹记录。
+- agent_runtime/gateway.py 提供 HTTP、WebSocket、MCP stdio 和 CLI 入口。
+- agent_runtime/kernel.py 提供 model router、planning model seam、step limit、用户等待和执行核验闭环。
+- agent_runtime/skills.py 提供技能 manifest、权限声明、版本、成功/失败/接管条件、签名和本地导入。
+- agent_runtime/replay.py 提供 trace dry-run、指标摘要、观察帧差异和静态 Workbench HTML。
 - fixtures/agent-fixture/ 是本地无敏感信息任务应用，覆盖计算器、搜索、笔记、长页面、弹窗、人工接管和故意失败。
 - experiments/runtime_probe/ 是独立 Kotlin AccessibilityService 的最小可运行探针。
 - scripts/run_uiautomator2_probe.py 和 scripts/run_uiautomator2_tasks.py 运行现有 uiautomator2 执行器。
 - scripts/run_toolkit_suite.py 运行 Agent-Ready Toolkit 的观察检查。
+- scripts/run_toolkit_report.py 生成 JSON 和 Markdown Toolkit 报告。
+- toolkit/gradle-plugin/ 提供可安装的 Agent-Ready Gradle task plugin 源码。
 - protocol.schema.json 和 docs/protocol.md 描述观察和动作协议。
 - DECISION.md 和 EXPERIMENTS.md 记录源码证据、原始指标、失败和架构选择。
 
@@ -67,6 +73,24 @@ adb 不要求加入 PATH。脚本会从 ANDROID_SDK_ROOT 或 ANDROID_HOME 下查
 运行 toolkit 检查。
 
     python .\scripts\run_toolkit_suite.py --output .\reports\toolkit-suite.json
+    python .\scripts\run_toolkit_report.py
+
+启动 Gateway。
+
+    python -m agent_runtime.gateway serve --host 127.0.0.1 --port 8787 --output-root .\logs
+
+Gateway endpoints include /health, /v1/status, /v1/observe, /v1/actions, /v1/stop, /v1/resume, /v1/kernel/run, /v1/skills, /v1/skills/import and /ws. MCP stdio is available through python -m agent_runtime.gateway mcp.
+
+生成 Workbench。
+
+    python scripts/replay_trace.py logs/<run-id>/trace.json --html reports/workbench.html
+
+管理本地签名技能。
+
+    $env:AGENT_SKILL_SIGNING_KEY = "local-development-key"
+    python scripts/skill_registry.py sign skills/examples/notes.skill.json
+    python scripts/skill_registry.py import skills/examples/notes.skill.json --registry skills/installed
+    python scripts/skill_registry.py list --registry skills/installed
 
 ## 运行 uiautomator2 实验
 
@@ -108,4 +132,4 @@ adb 不要求加入 PATH。脚本会从 ANDROID_SDK_ROOT 或 ANDROID_HOME 下查
 
 ## 事实边界
 
-当前垂直切片的生产适配器是直接 ADB。uiautomator2 已通过真实模拟器实验并可以替换设备操作适配器。AccessibilityService 只完成了最小 Kotlin 观察和点击探针。MediaProjection、OCR、MCP、HTTP、WebSocket、CLI、Workbench、Skill Registry、Gradle Lint 和 GitHub Actions 还没有被实现，也没有在本次实验中被宣称已验证。
+当前 reference executor 是直接 ADB，uiautomator2 可以替换设备操作适配器。Gateway、MCP、HTTP、WebSocket、CLI、Kernel seam、Skill Registry、Replay、Workbench HTML、Toolkit Markdown 报告和 GitHub Actions 已实现并有本地测试。AccessibilityService 仍然是最小 Kotlin probe。MediaProjection、OCR、Shizuku、真实厂商后台通道和社区公钥签名仍需要设备和密钥基础设施验证。
